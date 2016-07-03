@@ -41,7 +41,7 @@
 　　categoryBookList：[[id, bookName, bookURL],]  
 　　popularCategoryList：[[name, content],]  
 　　post()方法需考虑容错处理。  
-## Method
+## DB helper Method
 ### getPopularBook()
 　　函数通过调用数据库API并进行相关操作，找出n个热门书籍（点击次数最多），返回一个热门书籍列表[[id, bookName, bookURL], ]。
 　　id：书籍编号，构成前端中每个书籍的链接（/book/id）  
