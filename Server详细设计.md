@@ -58,7 +58,7 @@
 ### getAllCategory(page, count)
 　　调用数据库API返回一个标签列表[[name, content],]。  
 ### getBookInfo(id)
-　　根据书籍id值，调用数据库API，返回书本详细信息列表[书名,作者,出版社,豆瓣分,评分人数,内容简介,作者简介,中大借阅链接,[[id, bookName, bookURL], ] ]。  
+　　根据书籍id值，调用数据库API，返回书本详细信息列表[书名,书籍图片链接,作者,出版社,豆瓣分,评分人数,内容简介,作者简介,中大借阅链接,[[id, bookName, bookURL], ] ]  
 　　[[id, bookName],]：类似书籍列表  
 ### getBookByCategory(name, page, count)
 　　根据分类标签name值，调用数据库API，返回一个该类书籍列表[[id, bookName, bookURL], ]。  
