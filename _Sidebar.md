@@ -4,4 +4,4 @@
 
 **[细化](https://github.com/zhangq49/SYSU-book-recommendation/wiki/%E7%BB%86%E5%8C%96)**
 
-**[Server详细设计](https://github.com/zhangq49/SYSU-book-recommendation/wiki/Server%E8%AF%A6%E7%BB%86%E8%AE%BE%E8%AE%A1)**
+* **[Server详细设计](https://github.com/zhangq49/SYSU-book-recommendation/wiki/Server%E8%AF%A6%E7%BB%86%E8%AE%BE%E8%AE%A1)**
